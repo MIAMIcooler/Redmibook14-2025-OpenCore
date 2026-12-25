@@ -4,7 +4,7 @@ OpenCore for Redmibook 14 2025, with an i5-12450H
 ## Notice
 This is made for macOS Tahoe
 
-Please see Post-install for details 
+Please see [Post-install](https://github.com/MIAMIcooler/Redmibook14-2025-OpenCore#post-install) for details 
 
 ## Downloads
 Later
