@@ -4,7 +4,7 @@ OpenCore for Redmibook 14 2025, with an i5-12450H
 ## Notice
 This is made for macOS Tahoe
 
-Graphics are buggy 
+Please see Post-install for details 
 
 ## Downloads
 Later
@@ -26,4 +26,9 @@ Later
 ```
 2. Copy the EFI folder and com.apple.recovery.boot to the USB
 3. Install macOS as you would
-   **Note: reboot is broken.** YUou'll need to force it off after 'MACH Reboot' 
+   **Note: reboot is broken.** YUou'll need to force it off after 'MACH Reboot'
+
+## Post-install
+The OOBE is laggy as hell because the wallpaper is animated. After the setup, change the wallpaper to a photo for stability
+
+For graphics acceleration to work, you'll need to instal WhateverXe-Graphics (in Releases)
