@@ -16,6 +16,7 @@ Later
 
 ## What doesn't work
 1. HDMI output (bugs out and hangs)
+2. Reboot (force turn it off after 'MACH Reboot')
 
 ## Installation
 Later
