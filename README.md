@@ -20,4 +20,10 @@ Later
 2. Reboot (force turn it off after 'MACH Reboot')
 
 ## Installation
-Later
+1. Download macOS recovery image using macrecovery:
+```
+./macrecovery.py -b Mac-CFF7D910A743CAAF -m 00000000000000000 -os latest download
+```
+2. Copy the EFI folder and com.apple.recovery.boot to the USB
+3. Install macOS as you would
+   **Note: reboot is broken.** YUou'll need to force it off after 'MACH Reboot' 
