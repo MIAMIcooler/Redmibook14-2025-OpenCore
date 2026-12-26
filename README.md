@@ -7,7 +7,7 @@ This is made for macOS Tahoe
 Please see [Post-install](https://github.com/MIAMIcooler/Redmibook14-2025-OpenCore#post-install) for details 
 
 ## Downloads
-Later
+1.0.9: [OpenCore](https://github.com/MIAMIcooler/Redmibook14-2025-OpenCore/releases/download/1.0.9/OC.zip) [WXe-Graphics](https://github.com/MIAMIcooler/Redmibook14-2025-OpenCore/releases/download/1.0.9/WXe-Graphics.pkg)
 
 ## What works
 1. Graphics acceleration (after patching)
